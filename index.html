@@ -1,0 +1,73 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fffbe7">
+<meta name="description" content="Pantau progres tabungan untuk MacBook Air M5.">
+<title>Nabung Dulu — Wishlist MacBook Air</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="shell">
+<header class="masthead">
+  <a class="brand" href="./"><span class="mark" aria-hidden="true">✦</span>Nabung Dulu<span class="brand-dot">.</span></a>
+</header>
+<main>
+  <div class="intro">
+    <h1>Wishlist <span>impian.</span></h1>
+    <p>Sisihkan sedikit demi sedikit untuk MacBook incaranmu.</p>
+  </div>
+  <div class="dashboard">
+    <section class="card wishlist" aria-labelledby="product-title">
+      <div class="product-visual">
+        <span class="badge">TARGET BELI</span>
+        <img src="macbook-front-transparent.png" alt="MacBook berwarna gelap tampak depan" width="1536" height="1024">
+      </div>
+      <div class="product-info">
+        <h2 id="product-title">MacBook Air M5</h2>
+        <ul class="specs" aria-label="Spesifikasi">
+          <li>13 inci</li><li>Chip M5</li><li>RAM 16 GB</li><li>SSD 512 GB</li>
+        </ul>
+      </div>
+    </section>
+    <section class="card progress" aria-labelledby="progress-title">
+      <div class="section-top"><h2 id="progress-title">Progres tabungan</h2><span id="percent" class="percent">0%</span></div>
+      <p class="saved" id="saved">Rp0</p>
+      <p class="target-line">dari target <strong id="target">Rp20.000.000</strong></p>
+      <progress id="progress-bar" max="100" value="0" aria-labelledby="progress-title"></progress>
+      <div class="progress-ends"><span>Rp0</span><span id="bar-target">Rp20.000.000</span></div>
+      <div class="remaining"><span>Sisa target</span><strong id="remaining">Rp20.000.000</strong></div>
+    </section>
+    <section class="card forms" aria-labelledby="forms-title">
+      <h2 id="forms-title">Kelola tabungan</h2>
+      <form id="deposit-form">
+        <label for="deposit">Nominal setoran</label>
+        <div class="field-row">
+          <div class="field"><span aria-hidden="true">Rp</span><input id="deposit" type="text" inputmode="numeric" autocomplete="off" placeholder="500.000" required></div>
+          <button type="submit">+ Tambah</button>
+        </div>
+      </form>
+      <form id="target-form">
+        <label for="price">Target harga</label>
+        <div class="field-row">
+          <div class="field"><span aria-hidden="true">Rp</span><input id="price" type="text" inputmode="numeric" autocomplete="off" value="20.000.000" required></div>
+          <button type="submit" class="secondary">Simpan</button>
+        </div>
+      </form>
+      <p class="status" id="status" role="status"></p>
+    </section>
+    <section class="card motivation" aria-labelledby="motivation-title">
+      <span class="quote" aria-hidden="true">✦</span>
+      <div><h2 id="motivation-title">Mulai dari setoran pertama.</h2><p id="motivation-text">Berapapun yang kamu sisihkan hari ini, targetmu jadi lebih dekat.</p></div>
+    </section>
+  </div>
+</main>
+<footer>NABUNG DULU</footer>
+</div>
+</body>
+</html>
+
+
+
