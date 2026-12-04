@@ -11,7 +11,7 @@
 
 <p align="center">
   <strong>13 inci · Chip M5 · RAM 16 GB · SSD 512 GB</strong><br>
-  <a href="https://lybaimm.github.io/macbook-wishlist/">Buka website</a>
+  <a href="https://lybaimm.github.io/Macbook-Wishlist/">Buka website</a>
 </p>
 
 ## Cara pakai
